@@ -1,0 +1,7 @@
+# AHTSON HOLDINGS LTD
+# Allow search engines to index the public website.
+User-agent: *
+Allow: /
+
+# After connecting your production domain, add a Sitemap line here, for example:
+# Sitemap: https://www.your-domain.com/sitemap.xml
