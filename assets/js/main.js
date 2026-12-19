@@ -256,11 +256,10 @@
   var serviceCards = Array.prototype.slice.call(document.querySelectorAll('.service-card'));
   var activeFilter = 'all';
   var filterLabels = {
-    all: 'All Services',
-    operations: 'Operations Consulting',
-    safety: 'Safety & Quality',
-    training: 'Training',
-    inspection: 'Inspection & Surveying'
+    all: 'All Capabilities',
+    operations: 'Operations',
+    integrity: 'Integrity & HSE',
+    advisory: 'Training & Advisory'
   };
 
   function applyFilter(filter) {
@@ -293,10 +292,10 @@
 
     if (servicesCount) {
       if (filter === 'all') {
-        servicesCount.textContent = 'Showing all ' + visibleCount + ' services';
+        servicesCount.textContent = 'Showing all ' + visibleCount + ' capability areas';
       } else {
         servicesCount.textContent =
-          'Showing ' + visibleCount + ' ' + (visibleCount === 1 ? 'service' : 'services') +
+          'Showing ' + visibleCount + ' ' + (visibleCount === 1 ? 'capability area' : 'capability areas') +
           ' in ' + filterLabels[filter];
       }
     }
